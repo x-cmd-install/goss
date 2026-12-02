@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 0 | 3 | 7 | 0 | 1 | 3 |
-| last60d | 2026-10-02 | 0 | 13 | 10 | 0 | 3 | 11 |
-| 90d | 2026-09-02 | 0 | 21 | 11 | 0 | 4 | 23 |
-| last180d | 2026-06-04 | 1 | 62 | 13 | 8 | 7 | 79 |
-| 360d | 2025-12-06 | 1 | 71 | 16 | 9 | 8 | 80 |
-| last720d | 2024-12-11 | 1 | 80 | 18 | 17 | 17 | 82 |
+| 30d | 2026-11-02 | 0 | 3 | 7 | 0 | 1 | 3 |
+| last60d | 2026-10-03 | 0 | 11 | 10 | 0 | 3 | 11 |
+| 90d | 2026-09-03 | 0 | 21 | 11 | 0 | 4 | 23 |
+| last180d | 2026-06-05 | 1 | 62 | 13 | 8 | 7 | 79 |
+| 360d | 2025-12-07 | 1 | 70 | 16 | 9 | 8 | 80 |
+| last720d | 2024-12-12 | 1 | 80 | 18 | 17 | 17 | 82 |
 
 ## Release assets
 
@@ -95,4 +95,4 @@ Install metadata for goss lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T19:24:38Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T22:19:11Z._
