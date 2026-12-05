@@ -1,19 +1,19 @@
-- repo: raspbian_stable
-  subrepo: main
+- repo: deepin_25
+  subrepo: community
   srcname: goss
   binnames:
     - goss
   visiblename: goss
   version: 0.4.9
-  origversion: 0.4.9-2
+  origversion: 0.4.9-1
   status: outdated
   maintainers:
     - team+pkg-go@tracker.debian.org
     - lena.voytek@canonical.com
   categories:
     - misc
-- repo: raspbian_testing
-  subrepo: main
+- repo: devuan_unstable
+  subrepo: unstable/main
   srcname: goss
   binnames:
     - goss
@@ -26,20 +26,18 @@
     - lena@debian.org
   categories:
     - misc
-- repo: ubuntu_25_04
-  subrepo: plucky/universe
-  srcname: goss
-  binnames:
-    - goss
-  visiblename: goss
+- repo: aur
+  srcname: goss-bin
+  binname: goss-bin
+  visiblename: goss-bin
   version: 0.4.9
   origversion: 0.4.9-1
   status: outdated
+  summary: Quick and Easy server testing/validation
   maintainers:
-    - team+pkg-go@tracker.debian.org
-    - lena.voytek@canonical.com
-  categories:
-    - universe/misc
+    - webcaptcha@aur
+  licenses:
+    - Apache
 - repo: debian_13
   subrepo: trixie/main
   srcname: goss
@@ -68,48 +66,8 @@
     - lena@debian.org
   categories:
     - misc
-- repo: aur
-  srcname: goss-bin
-  binname: goss-bin
-  visiblename: goss-bin
-  version: 0.4.9
-  origversion: 0.4.9-1
-  status: outdated
-  summary: Quick and Easy server testing/validation
-  maintainers:
-    - webcaptcha@aur
-  licenses:
-    - Apache
 - repo: debian_unstable
   subrepo: sid/main
-  srcname: goss
-  binnames:
-    - goss
-  visiblename: goss
-  version: 0.4.10
-  origversion: 0.4.10-1
-  status: newest
-  maintainers:
-    - team+pkg-go@tracker.debian.org
-    - lena@debian.org
-  categories:
-    - misc
-- repo: deepin_25
-  subrepo: community
-  srcname: goss
-  binnames:
-    - goss
-  visiblename: goss
-  version: 0.4.9
-  origversion: 0.4.9-1
-  status: outdated
-  maintainers:
-    - team+pkg-go@tracker.debian.org
-    - lena.voytek@canonical.com
-  categories:
-    - misc
-- repo: devuan_unstable
-  subrepo: unstable/main
   srcname: goss
   binnames:
     - goss
@@ -294,6 +252,19 @@
     - anthony@roussel.dev
   licenses:
     - Apache-2.0
+- repo: nix_stable_26_11
+  srcname: goss
+  visiblename: goss
+  version: 0.4.10
+  origversion: null
+  status: newest
+  summary: Quick and easy server validation
+  maintainers:
+    - hyzual@gmail.com
+    - hello+nixpkgs@j-k.io
+    - anthony@roussel.dev
+  licenses:
+    - Apache-2.0
 - repo: nix_unstable
   srcname: goss
   visiblename: goss
@@ -389,6 +360,48 @@
     - lena.voytek@canonical.com
   categories:
     - admin
+- repo: raspbian_stable
+  subrepo: main
+  srcname: goss
+  binnames:
+    - goss
+  visiblename: goss
+  version: 0.4.9
+  origversion: 0.4.9-2
+  status: outdated
+  maintainers:
+    - team+pkg-go@tracker.debian.org
+    - lena.voytek@canonical.com
+  categories:
+    - misc
+- repo: raspbian_testing
+  subrepo: main
+  srcname: goss
+  binnames:
+    - goss
+  visiblename: goss
+  version: 0.4.10
+  origversion: 0.4.10-1
+  status: newest
+  maintainers:
+    - team+pkg-go@tracker.debian.org
+    - lena@debian.org
+  categories:
+    - misc
+- repo: ubuntu_25_04
+  subrepo: plucky/universe
+  srcname: goss
+  binnames:
+    - goss
+  visiblename: goss
+  version: 0.4.9
+  origversion: 0.4.9-1
+  status: outdated
+  maintainers:
+    - team+pkg-go@tracker.debian.org
+    - lena.voytek@canonical.com
+  categories:
+    - universe/misc
 - repo: ubuntu_25_10
   subrepo: questing/universe
   srcname: goss
