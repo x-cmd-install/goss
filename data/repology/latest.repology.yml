@@ -1,31 +1,17 @@
-- repo: deepin_25
-  subrepo: community
+- repo: ubuntu_26_04
+  subrepo: resolute/universe
   srcname: goss
   binnames:
     - goss
   visiblename: goss
   version: 0.4.9
-  origversion: 0.4.9-1
+  origversion: 0.4.9-3
   status: outdated
   maintainers:
     - team+pkg-go@tracker.debian.org
     - lena.voytek@canonical.com
   categories:
-    - misc
-- repo: devuan_unstable
-  subrepo: unstable/main
-  srcname: goss
-  binnames:
-    - goss
-  visiblename: goss
-  version: 0.4.10
-  origversion: 0.4.10-1
-  status: newest
-  maintainers:
-    - team+pkg-go@tracker.debian.org
-    - lena@debian.org
-  categories:
-    - misc
+    - universe/misc
 - repo: aur
   srcname: goss-bin
   binname: goss-bin
@@ -80,6 +66,48 @@
     - lena@debian.org
   categories:
     - misc
+- repo: devuan_unstable
+  subrepo: unstable/main
+  srcname: goss
+  binnames:
+    - goss
+  visiblename: goss
+  version: 0.4.10
+  origversion: 0.4.10-1
+  status: newest
+  maintainers:
+    - team+pkg-go@tracker.debian.org
+    - lena@debian.org
+  categories:
+    - misc
+- repo: deepin_25
+  subrepo: community
+  srcname: goss
+  binnames:
+    - goss
+  visiblename: goss
+  version: 0.4.9
+  origversion: 0.4.9-1
+  status: outdated
+  maintainers:
+    - team+pkg-go@tracker.debian.org
+    - lena.voytek@canonical.com
+  categories:
+    - misc
+- repo: ubuntu_25_10
+  subrepo: questing/universe
+  srcname: goss
+  binnames:
+    - goss
+  visiblename: goss
+  version: 0.4.9
+  origversion: 0.4.9-2
+  status: outdated
+  maintainers:
+    - team+pkg-go@tracker.debian.org
+    - lena.voytek@canonical.com
+  categories:
+    - universe/misc
 - repo: epel_10
   srcname: goss
   binnames:
@@ -319,7 +347,7 @@
   categories:
     - Development/Tools/Other
 - repo: parrot
-  subrepo: parrot/main
+  subrepo: parrot-updates/main
   srcname: goss
   binnames:
     - goss
@@ -333,7 +361,7 @@
   categories:
     - misc
 - repo: parrot
-  subrepo: parrot-updates/main
+  subrepo: parrot/main
   srcname: goss
   binnames:
     - goss
@@ -396,34 +424,6 @@
   visiblename: goss
   version: 0.4.9
   origversion: 0.4.9-1
-  status: outdated
-  maintainers:
-    - team+pkg-go@tracker.debian.org
-    - lena.voytek@canonical.com
-  categories:
-    - universe/misc
-- repo: ubuntu_25_10
-  subrepo: questing/universe
-  srcname: goss
-  binnames:
-    - goss
-  visiblename: goss
-  version: 0.4.9
-  origversion: 0.4.9-2
-  status: outdated
-  maintainers:
-    - team+pkg-go@tracker.debian.org
-    - lena.voytek@canonical.com
-  categories:
-    - universe/misc
-- repo: ubuntu_26_04
-  subrepo: resolute/universe
-  srcname: goss
-  binnames:
-    - goss
-  visiblename: goss
-  version: 0.4.9
-  origversion: 0.4.9-3
   status: outdated
   maintainers:
     - team+pkg-go@tracker.debian.org
