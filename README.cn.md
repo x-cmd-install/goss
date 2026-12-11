@@ -43,27 +43,27 @@ x install goss
 ## 发布
 
 - **最新版本**: `v0.4.10` (2026-07-26)
-- **最近提交**: 2026-12-06
+- **最近提交**: 2026-12-11
 - **Release 含资产**: 16 个
 
 ## 流行度
 
-- **Star**: 6,013 · **Fork**: 509 · **开放 issue**: 507 · **贡献者**: 137
+- **Star**: 6,014 · **Fork**: 510 · **开放 issue**: 508 · **贡献者**: 138
 
 ## 累计统计
 
-- **发布数**: 74 · **已合并 PR**: 448 · **开放 PR**: 19 · **已关闭 issue**: 456 · **开放 issue**: 51 · **提交数**: 668
+- **发布数**: 74 · **已合并 PR**: 449 · **开放 PR**: 19 · **已关闭 issue**: 456 · **开放 issue**: 52 · **提交数**: 669
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 0 | 4 | 6 | 0 | 0 | 5 |
-| last60d | 2026-10-11 | 0 | 12 | 10 | 0 | 3 | 12 |
-| 90d | 2026-09-11 | 0 | 21 | 12 | 0 | 3 | 20 |
-| last180d | 2026-06-13 | 1 | 62 | 14 | 7 | 7 | 78 |
-| 360d | 2025-12-15 | 1 | 72 | 17 | 9 | 8 | 82 |
-| last720d | 2024-12-20 | 1 | 82 | 19 | 15 | 17 | 84 |
+| 30d | 2026-11-11 | 0 | 5 | 6 | 0 | 1 | 6 |
+| last60d | 2026-10-12 | 0 | 13 | 10 | 0 | 4 | 13 |
+| 90d | 2026-09-12 | 0 | 20 | 12 | 0 | 4 | 21 |
+| last180d | 2026-06-14 | 1 | 63 | 14 | 7 | 8 | 79 |
+| 360d | 2025-12-16 | 1 | 73 | 17 | 9 | 9 | 83 |
+| last720d | 2024-12-21 | 1 | 83 | 19 | 15 | 18 | 85 |
 
 ## Release 资产
 
@@ -86,20 +86,6 @@ x install goss
 | [kgoss](https://github.com/goss-org/goss/releases/download/v0.4.10/kgoss) | 9.0 KiB | `other` |
 | [kgoss.sha256](https://github.com/goss-org/goss/releases/download/v0.4.10/kgoss.sha256) | 72 B | `other` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/goss) 上共有 **33** 个发行版报告此项目。**13** 个 ✅ 已是最新上游版本，**20** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Debian unstable | `0.4.10` | ✅ latest |
-| Debian 14 | `0.4.10` | ✅ latest |
-| Debian 13 | `0.4.9` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `0.4.9` | ⚠️ outdated |
-| Fedora rawhide | `0.4.10` | ✅ latest |
-| Nix unstable | `0.4.10` | ✅ latest |
-| openSUSE Tumbleweed | `0.4.9` | ⚠️ outdated |
-
 ## 改进这些数据
 
 goss 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `goss` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -109,4 +95,4 @@ goss 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261210.yml` · 2026-12-10T15:03:00Z._
+_数据快照: `data/card/261211.yml` · 2026-12-11T17:12:04Z._
