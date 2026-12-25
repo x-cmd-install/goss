@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 6,019 · **Forks**: 511 · **Open issues**: 508 · **Contributors**: 138
+- **Stars**: 6,020 · **Forks**: 511 · **Open issues**: 508 · **Contributors**: 138
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 0 | 9 | 4 | 0 | 1 | 11 |
-| last60d | 2026-10-25 | 0 | 14 | 10 | 0 | 2 | 14 |
-| 90d | 2026-09-25 | 0 | 24 | 14 | 0 | 4 | 21 |
-| last180d | 2026-06-27 | 1 | 66 | 16 | 7 | 8 | 81 |
-| 360d | 2025-12-29 | 1 | 77 | 18 | 9 | 9 | 88 |
-| last720d | 2025-01-03 | 1 | 88 | 21 | 14 | 18 | 89 |
+| 30d | 2026-11-25 | 0 | 9 | 4 | 0 | 1 | 11 |
+| last60d | 2026-10-26 | 0 | 14 | 10 | 0 | 2 | 14 |
+| 90d | 2026-09-26 | 0 | 21 | 14 | 0 | 4 | 21 |
+| last180d | 2026-06-28 | 1 | 66 | 16 | 7 | 8 | 81 |
+| 360d | 2025-12-30 | 1 | 77 | 18 | 9 | 9 | 88 |
+| last720d | 2025-01-04 | 1 | 88 | 21 | 14 | 18 | 89 |
 
 ## Release assets
 
@@ -95,4 +95,4 @@ Install metadata for goss lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T07:01:58Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T07:24:56Z._
