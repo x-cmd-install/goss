@@ -1,17 +1,45 @@
-- repo: ubuntu_26_04
-  subrepo: resolute/universe
+- repo: raspbian_testing
+  subrepo: main
+  srcname: goss
+  binnames:
+    - goss
+  visiblename: goss
+  version: 0.4.10
+  origversion: 0.4.10-1
+  status: newest
+  maintainers:
+    - team+pkg-go@tracker.debian.org
+    - lena@debian.org
+  categories:
+    - misc
+- repo: devuan_unstable
+  subrepo: unstable/main
+  srcname: goss
+  binnames:
+    - goss
+  visiblename: goss
+  version: 0.4.10
+  origversion: 0.4.10-1
+  status: newest
+  maintainers:
+    - team+pkg-go@tracker.debian.org
+    - lena@debian.org
+  categories:
+    - misc
+- repo: raspbian_stable
+  subrepo: main
   srcname: goss
   binnames:
     - goss
   visiblename: goss
   version: 0.4.9
-  origversion: 0.4.9-3
+  origversion: 0.4.9-2
   status: outdated
   maintainers:
     - team+pkg-go@tracker.debian.org
     - lena.voytek@canonical.com
   categories:
-    - universe/misc
+    - misc
 - repo: aur
   srcname: goss-bin
   binname: goss-bin
@@ -66,20 +94,6 @@
     - lena@debian.org
   categories:
     - misc
-- repo: devuan_unstable
-  subrepo: unstable/main
-  srcname: goss
-  binnames:
-    - goss
-  visiblename: goss
-  version: 0.4.10
-  origversion: 0.4.10-1
-  status: newest
-  maintainers:
-    - team+pkg-go@tracker.debian.org
-    - lena@debian.org
-  categories:
-    - misc
 - repo: deepin_25
   subrepo: community
   srcname: goss
@@ -94,20 +108,6 @@
     - lena.voytek@canonical.com
   categories:
     - misc
-- repo: ubuntu_25_10
-  subrepo: questing/universe
-  srcname: goss
-  binnames:
-    - goss
-  visiblename: goss
-  version: 0.4.9
-  origversion: 0.4.9-2
-  status: outdated
-  maintainers:
-    - team+pkg-go@tracker.debian.org
-    - lena.voytek@canonical.com
-  categories:
-    - universe/misc
 - repo: epel_10
   srcname: goss
   binnames:
@@ -339,7 +339,7 @@
     - goss-debugsource
   visiblename: goss
   version: 0.4.9
-  origversion: 0.4.9-2.7
+  origversion: 0.4.9-2.8
   status: outdated
   summary: Quick and Easy server testing/validation
   licenses:
@@ -347,7 +347,7 @@
   categories:
     - Development/Tools/Other
 - repo: parrot
-  subrepo: parrot-updates/main
+  subrepo: parrot/main
   srcname: goss
   binnames:
     - goss
@@ -361,7 +361,7 @@
   categories:
     - misc
 - repo: parrot
-  subrepo: parrot/main
+  subrepo: parrot-updates/main
   srcname: goss
   binnames:
     - goss
@@ -388,8 +388,22 @@
     - lena.voytek@canonical.com
   categories:
     - admin
-- repo: raspbian_stable
-  subrepo: main
+- repo: ubuntu_25_04
+  subrepo: plucky/universe
+  srcname: goss
+  binnames:
+    - goss
+  visiblename: goss
+  version: 0.4.9
+  origversion: 0.4.9-1
+  status: outdated
+  maintainers:
+    - team+pkg-go@tracker.debian.org
+    - lena.voytek@canonical.com
+  categories:
+    - universe/misc
+- repo: ubuntu_25_10
+  subrepo: questing/universe
   srcname: goss
   binnames:
     - goss
@@ -401,29 +415,15 @@
     - team+pkg-go@tracker.debian.org
     - lena.voytek@canonical.com
   categories:
-    - misc
-- repo: raspbian_testing
-  subrepo: main
-  srcname: goss
-  binnames:
-    - goss
-  visiblename: goss
-  version: 0.4.10
-  origversion: 0.4.10-1
-  status: newest
-  maintainers:
-    - team+pkg-go@tracker.debian.org
-    - lena@debian.org
-  categories:
-    - misc
-- repo: ubuntu_25_04
-  subrepo: plucky/universe
+    - universe/misc
+- repo: ubuntu_26_04
+  subrepo: resolute/universe
   srcname: goss
   binnames:
     - goss
   visiblename: goss
   version: 0.4.9
-  origversion: 0.4.9-1
+  origversion: 0.4.9-3
   status: outdated
   maintainers:
     - team+pkg-go@tracker.debian.org
@@ -458,3 +458,15 @@
     - lena@debian.org
   categories:
     - universe/misc
+- repo: vaur
+  srcname: goss-bin
+  binname: goss-bin
+  visiblename: goss-bin
+  version: 0.4.9
+  origversion: 0.4.9-1
+  status: outdated
+  summary: Quick and Easy server testing/validation
+  maintainers:
+    - webcaptcha@aur
+  licenses:
+    - Apache
