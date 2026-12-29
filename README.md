@@ -52,18 +52,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 74 · **Merged PRs**: 455 · **Open PRs**: 21 · **Closed issues**: 456 · **Open issues**: 52 · **Commits**: 675
+- **Releases**: 74 · **Merged PRs**: 455 · **Open PRs**: 22 · **Closed issues**: 456 · **Open issues**: 52 · **Commits**: 675
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 0 | 9 | 4 | 0 | 1 | 9 |
-| last60d | 2026-10-29 | 0 | 15 | 10 | 0 | 2 | 12 |
-| 90d | 2026-09-29 | 0 | 22 | 14 | 0 | 4 | 20 |
-| last180d | 2026-07-01 | 1 | 65 | 16 | 7 | 8 | 78 |
-| 360d | 2026-01-02 | 1 | 78 | 18 | 9 | 9 | 89 |
-| last720d | 2025-01-07 | 1 | 89 | 21 | 14 | 18 | 90 |
+| 30d | 2026-11-29 | 0 | 9 | 5 | 0 | 1 | 9 |
+| last60d | 2026-10-30 | 0 | 15 | 11 | 0 | 2 | 12 |
+| 90d | 2026-09-30 | 0 | 22 | 15 | 0 | 4 | 20 |
+| last180d | 2026-07-02 | 1 | 65 | 17 | 7 | 8 | 78 |
+| 360d | 2026-01-03 | 1 | 78 | 19 | 9 | 9 | 89 |
+| last720d | 2025-01-08 | 1 | 89 | 22 | 14 | 18 | 90 |
 
 ## Release assets
 
@@ -86,6 +86,20 @@ Lowest-scoring checks:
 | [kgoss](https://github.com/goss-org/goss/releases/download/v0.4.10/kgoss) | 9.0 KiB | `other` |
 | [kgoss.sha256](https://github.com/goss-org/goss/releases/download/v0.4.10/kgoss.sha256) | 72 B | `other` |
 
+## Distribution status
+
+Reported by **34** distros on [repology.org](https://repology.org/project/goss). **13** are ✅ on the latest upstream release, **21** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `0.4.10` | ✅ latest |
+| Debian 14 | `0.4.10` | ✅ latest |
+| Debian 13 | `0.4.9` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `0.4.9` | ⚠️ outdated |
+| Fedora rawhide | `0.4.10` | ✅ latest |
+| Nix unstable | `0.4.10` | ✅ latest |
+| openSUSE Tumbleweed | `0.4.9` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for goss lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `goss` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -95,4 +109,4 @@ Install metadata for goss lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T07:39:35Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T08:01:03Z._
